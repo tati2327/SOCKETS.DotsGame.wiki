@@ -16,4 +16,5 @@ Goals
 GSON-JSON:
 https://github.com/google/gson/blob/master/UserGuide.md#TOC-Overview
 https://www.adictosaltrabajo.com/tutoriales/gson-java-json/
+https://howtodoinjava.com/apache-commons/google-gson-tutorial-convert-java-object-to-from-json/
 
